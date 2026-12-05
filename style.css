@@ -1,0 +1,184 @@
+
+/* General page styling */
+
+body {
+    background-color: #10141f;
+    color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Website header */
+
+header {
+    background-color: #1e2638;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+header h1 {
+    font-family: Verdana, sans-serif;
+    color: #a78bfa;
+    font-size: 36px;
+    margin: 0;
+}
+
+header p {
+    color: #cbd5e1;
+    margin: 5px;
+    font-style: italic;
+}
+
+/* Global navigation */
+
+nav {
+    background-color: #252e42;
+    text-align: center;
+    padding: 10px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav li {
+    display: inline-block;
+    margin: 5px;
+}
+
+nav a {
+    display: block;
+    color: #f1f5f9;
+    text-decoration: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+}
+
+/* Navigation hover and current page */
+
+nav a:hover {
+    background-color: #60a5fa;
+    color: #10141f;
+}
+
+nav a.active {
+    background-color: #a78bfa;
+    color: #10141f;
+    font-weight: bold;
+}
+
+/* Main content */
+
+main {
+    max-width: 1000px;
+    margin: 25px auto;
+    padding: 30px;
+    background-color: #1e2638;
+    border-radius: 8px;
+}
+
+/* Headings */
+
+h2 {
+    color: #a78bfa;
+    font-family: Verdana, sans-serif;
+    border-bottom: 2px solid #39445c;
+    padding-bottom: 8px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #60a5fa;
+    font-family: Verdana, sans-serif;
+    margin-top: 25px;
+}
+
+/* Paragraphs and lists */
+
+p {
+    margin-bottom: 15px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* Links */
+
+a {
+    color: #60a5fa;
+}
+
+a:hover {
+    color: #a78bfa;
+}
+
+/* General image styling */
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Banner images */
+
+.banner {
+    display: block;
+    width: 100%;
+    margin: 20px auto;
+}
+
+/* Genre and game images */
+
+.genre-image {
+    display: block;
+    width: 500px;
+    margin: 15px auto;
+}
+
+/* CSS image rollover */
+
+.genre-image:hover {
+    opacity: 0.8;
+    box-shadow: 0 0 15px #60a5fa;
+}
+
+/* Comparison tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+}
+
+th, td {
+    border: 1px solid #526078;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #39445c;
+}
+
+td {
+    background-color: #252e42;
+}
+
+/* Website footer */
+
+footer {
+    background-color: #1e2638;
+    text-align: center;
+    padding: 20px;
+    border-top: 2px solid #39445c;
+}
+
+footer p {
+    margin: 5px;
+    font-size: 14px;
+}
